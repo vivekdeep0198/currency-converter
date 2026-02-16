@@ -1,0 +1,1 @@
+A simple, responsive, and visually appealing currency converter built with HTML, CSS, and JavaScript. Users can enter an amount, select currencies from dropdown menus, and instantly get live exchange rates using the Frankfurter API. The app features a clean card-style design, gradient background, smooth animations, and mobile-friendly layout for an engaging user experience.
